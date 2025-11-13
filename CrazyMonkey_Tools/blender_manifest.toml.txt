@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "crazymonkey_tools"
+version = "1.2.0"
+name = "CrazyMonkey Tools"
+tagline = "Scene cleanup and optimization tools with auto-update and progress bar"
+maintainer = "Ian MacDonald"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+license = "GPL-3.0-or-later"
+
+[permissions]
+files = "Required for auto-update and cleanup operations"
+
+[build]
+# Optional: list submodules or Python files if needed
+paths_exclude = ["__pycache__", "*.pyo", "*.pyc", "*.zip"]
