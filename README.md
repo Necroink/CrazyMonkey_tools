@@ -1,0 +1,11 @@
+-------------------------
+FEATURES
+-------------------------
+- Delete orphan data (meshes, materials, images)
+- Remove duplicate vertices
+- Apply rotation and scale transforms
+- Organize objects by type into collections
+- Delete duplicate geometry (skips scattered/instanced meshes)
+- Manage shaders (make unique + delete unused)
+- Error-resilient and shows progress in Info panel
+- Future-ready for additional CrazyMonkey tools
